@@ -1,0 +1,13 @@
+Giọng Việt • Piper vi_VN-vais1000-medium, 22.050 Hz
+https://huggingface.co/rhasspy/piper-voices/tree/main/vi/vi_VN/vais1000/medium
+Dữ liệu VAIS 1000 Vietnamese Speech Synthesis Corpus
+https://ieee-dataport.org/documents/vais-1000-vietnamese-speech-synthesis-corpus
+https://creativecommons.org/licenses/by/4.0/
+Piper model card: fine-tuned from hifi_tts_92, Cori Samuel. Mô hình giữ nguyên trọng số, chia thành bốn tệp để truyền. Âm thanh được tổng hợp từ nội dung trò chơi.
+Piper phonemize WebAssembly 1.0.0, MIT, Konstantin Paulus
+https://github.com/diffusion-studio/piper-wasm
+Piper phonemize source: https://github.com/rhasspy/piper-phonemize
+eSpeak NG: https://github.com/espeak-ng/espeak-ng
+ONNX Runtime Web 1.22.0 (Microsoft, MIT): https://github.com/microsoft/onnxruntime/tree/v1.22.0
+
+Bản điều chỉnh cho Lá Chắn Số: chỉ đóng gói từ điển vi và en trong dữ liệu eSpeak NG, cập nhật chỉ mục đi kèm.
