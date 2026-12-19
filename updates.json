@@ -1,0 +1,57 @@
+[
+ {
+  "id": "ve-van-nghe",
+  "gate": 0,
+  "name": "Công an Phú Thọ",
+  "url": "https://congan.phutho.gov.vn/article/Canh-bao-thu-doan-loi-dung-hoat-dong-van-hoa-36317-34",
+  "q": "Trang bán vé văn nghệ dùng đúng áp phích của nhà văn hóa. Trang bảo chỉ còn hai ghế và yêu cầu đặt cọc vào tài khoản cá nhân. Em nhắc mẹ kiểm tra điều gì?",
+  "a": "Hỏi trực tiếp nhà văn hóa xem họ có bán vé qua trang đó không",
+  "b": "Đếm lượt thích của trang bán vé",
+  "c": "Xem áp phích có in đúng giờ biểu diễn không",
+  "why": "Áp phích thật có thể bị sao chép. Cần xác nhận cả nơi bán vé trước khi đặt cọc."
+ },
+ {
+  "id": "diem-thuong",
+  "gate": 1,
+  "name": "Công an An Giang",
+  "url": "https://congan.angiang.gov.vn/canh-bao-thu-doan-lua-dao-mao-danh-vietcombank-gui-tin-nhan-doi-qua-nhan-thuong",
+  "q": "Điện thoại của bố nhận tin báo điểm thưởng ngân hàng sắp hết hạn. Tin nhắn dẫn đến một trang yêu cầu thông tin cá nhân. Em nên gợi ý bố làm gì?",
+  "a": "Tự mở ứng dụng ngân hàng đã cài để kiểm tra điểm",
+  "b": "Điền vài thông tin để xem danh sách quà",
+  "c": "Gửi đường dẫn cho bà để bà đổi quà cùng",
+  "why": "Tên ngân hàng trong tin nhắn chưa chứng minh đó là người gửi thật. Không nhập thông tin trên trang đổi quà lạ."
+ },
+ {
+  "id": "bien-lai-gia",
+  "gate": 2,
+  "name": "Công an Gia Lai",
+  "url": "https://congan.gialai.gov.vn/vi/news/antt-trong-tinh/canh-bao-gia-chuyen-khoan-ngan-hang-thanh-cong-de-chiem-doat-tai-san-5433.html",
+  "q": "Em phụ mẹ bán sách cũ. Người mua gửi ảnh chuyển khoản thành công rồi giục giao sách, nhưng mẹ chưa thấy tiền. Bằng chứng nào mẹ nên kiểm tra?",
+  "a": "Giao dịch tiền vào trên tài khoản của chính mẹ",
+  "b": "Ảnh biên lai do người mua gửi lại lần hai",
+  "c": "Dòng chữ thành công màu xanh trong ảnh",
+  "why": "Ảnh biên lai có thể bị làm giả. Người lớn cần tự kiểm tra tiền đã vào tài khoản trước khi giao hàng."
+ },
+ {
+  "id": "quy-cuu-tro",
+  "gate": 3,
+  "name": "Công an xã Đại Phước",
+  "url": "https://daiphuoc.dongnai.gov.vn/vi/news/an-ninh-quoc-phong/cong-an-xa-dai-phuoc-canh-bao-thu-doan-mao-danh-quy-cuu-tro-bao-lu-de-chiem-doat-tien-tu-thien-1926.html",
+  "q": "Em nhờ AI tóm tắt lời kêu gọi cứu trợ sau bão. Bản tóm tắt giữ nguyên số tài khoản trong bài. Vì sao em chưa nên đăng lại cho lớp?",
+  "a": "AI tóm tắt nội dung, chưa xác minh tài khoản thuộc quỹ thật",
+  "b": "Bài tóm tắt chưa có nhiều lượt chia sẻ",
+  "c": "Cần thêm ảnh mưa lũ để lời kêu gọi thuyết phục hơn",
+  "why": "Cùng giáo viên đối chiếu thông báo gốc của quỹ. Kẻ gian có thể mạo danh tổ chức cứu trợ để nhận tiền."
+ },
+ {
+  "id": "tranh-tri-an",
+  "gate": 4,
+  "name": "Công an Hải Phòng",
+  "url": "https://congan.haiphong.gov.vn/Tin-An-ninh-trat-tu/Phong-An-ninh-mang-Canh-bao-ve-loi-dungNgay-Nha-giao-Viet-Nam-2011-de-giang-bay-phu-huynh-195926.html",
+  "q": "Bạn vừa gửi tranh dự thi tri ân thầy cô trên một trang lạ. Ban tổ chức nhờ bạn rủ cả lớp tham gia nhóm riêng. Em làm gì để giúp bạn mà không làm bạn xấu hổ?",
+  "a": "Nhắn riêng cho bạn, cùng hỏi cô trước khi mời thêm người",
+  "b": "Chuyển ngay lời mời để lớp mình đông nhất",
+  "c": "Đăng ảnh bạn lên nhóm và trách bạn cả tin",
+  "why": "Có cuộc thi vẽ giả mạo dịp 20/11. Hãy giúp bạn dừng chia sẻ và cùng xác minh với nhà trường."
+ }
+]
