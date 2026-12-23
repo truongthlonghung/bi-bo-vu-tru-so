@@ -53,5 +53,16 @@
   "b": "Chuyển ngay lời mời để lớp mình đông nhất",
   "c": "Đăng ảnh bạn lên nhóm và trách bạn cả tin",
   "why": "Có cuộc thi vẽ giả mạo dịp 20/11. Hãy giúp bạn dừng chia sẻ và cùng xác minh với nhà trường."
+ },
+ {
+  "id": "phim-ngan-tra-thuong",
+  "gate": 0,
+  "name": "Cổng thông tin Công an tỉnh Cà Mau",
+  "url": "https://congan.camau.gov.vn/ch26/1684-Canh-giac-truoc-chieu-tro-Xem-phim-ngan-kiem-tien.mhtml",
+  "q": "Anh của em xem vài phim ngắn trên một ứng dụng và nhận được một ít tiền thật. Giờ ứng dụng đòi nạp tiền để nhận thưởng tiếp. Khoản tiền đầu tiên cho thấy điều gì?",
+  "a": "Có thể đó là mồi để mình tin tưởng rồi nạp nhiều tiền hơn",
+  "b": "Ứng dụng đã trả một lần thì chắc chắn sẽ trả lần sau",
+  "c": "Nếu chỉ nạp lại số tiền vừa nhận thì ứng dụng vẫn đáng tin",
+  "why": "Trả thưởng nhỏ ban đầu có thể là cách dụ người xem bỏ tiền thật. Em hãy nhắc anh dừng lại, không nạp tiền và cùng báo cho bố mẹ."
  }
 ]
